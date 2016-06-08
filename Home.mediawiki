@@ -1,0 +1,38 @@
+Welcome to the shootings-data wiki!
+
+# Distinct datasets available
+
+{| 
+| Dataset name || Source || Content || Investigation status || Where to find
+|-
+| Citizens Police Data Project (CPDP)
+| CPD
+| ? 
+| ? 
+| Complaints data/
+|-
+| FOIA February
+| CPD
+| Firearm discharge
+| Open + Closed
+| Raw/raw dump Feburary2016
+|-
+| FOIA April
+| IPRA
+| Misconduct
+| Open + Closed
+| Raw/raw dump April2016
+|-
+| FOIA May
+| IPRA
+| Shootings
+| Open + Closed
+| Raw/raw dump May2016
+|-
+| June Dump
+| IPRA
+| Shootings + Taser + Death in Custody
+| Open 
+| http://portal.iprachicago.org/
+|}
+
