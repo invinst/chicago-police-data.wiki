@@ -34,3 +34,8 @@
 | http://portal.iprachicago.org/
 |}
 
+== Notes ==
+
+via @dgalt: 
+
+Of the 362 unique Complaint_Numbers (CRIDs) in the May dataset, 201 of them do not exist as unique Complaint_Numbers in April
