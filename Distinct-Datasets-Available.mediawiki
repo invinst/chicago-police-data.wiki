@@ -1,5 +1,3 @@
-== Distinct datasets available ==
-
 {| 
 | Dataset name || Source || Content || Investigation status || Where to find
 |-
