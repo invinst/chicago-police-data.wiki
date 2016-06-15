@@ -5,7 +5,7 @@ The collection at Archive.org includes 575 audio files from SoundCloud and 7 vid
 https://archive.org/details/iprashootings06032016
 
 # PDF Documents #
-DocumentCloud hosts 626 PDFs released on portal.iprachicago.org. DocumentCloud has OCRed these image PDFs to make them searchable. However, the OCR is imperfect, and most of the documents are checkbox forms. Use search to narrow down files, not tally accurate counts.
+All 626 PDFs released on portal.iprachicago.org are available as 1 zip file from the Archive.org link above and individually from the DocumentCloud link below. DocumentCloud has OCRed these image PDFs to make them searchable. However, the OCR is imperfect, and most of the documents are checkbox forms. Use search to narrow down files, not tally accurate counts.
 https://www.documentcloud.org/public/search/%22Project%20ID%22:%20%2227319%22
 
 Contact @banoonoo2 to report any problems with the archived files.
