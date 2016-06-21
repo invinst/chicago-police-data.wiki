@@ -38,5 +38,4 @@ via @dgalt:
 
 Of the 361 unique Complaint_Numbers (CRIDs) in the May dataset, 200 of them do not exist as unique Complaint_Numbers in April
 
-Of the 102 CRIDs listed in the June dump, 4 of them do not exist in either the April and May list of unique CRIDs:  [1042469, 1044336, 1045950, 1049286]. 
-Based on the CRID ranges and associated dates, these 4 were all from 2011.
+Of the 102 CRIDs listed in the June dump, 4 of them do not exist in either the April and May list of unique CRIDs:[1042469, 1044336, 1045950, 1049286]. 
