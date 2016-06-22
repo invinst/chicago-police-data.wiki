@@ -1,4 +1,4 @@
-# Notes from Chi Hack Night, June 21, 2016 about IPRA Use of Force Processes
+# Notes from Chi Hack Night, June 21, 2016 about IPRA Use of Force Investigation Processes
 
 ## Timeline of events
 
