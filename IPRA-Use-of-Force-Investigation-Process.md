@@ -7,7 +7,7 @@
   - In these documents the officer is called the "victim" and the person who has had force used on them are called the "subject", because use of force is only appropriate if officer is under threat i.e. a victim
   - Officer can also file a "narrative", but officers usually don't because could be subject to perjury
 3. Database receipt from IPRA
-4. IPRA decides to open an investigation or close it
+4. IPRA decides to open an investigation or close it (in this case, a CPD officer or IPRA officer is listed as the "Complainant")
 5. The subject or (her/his relatives) can choose to make a complaint to IPRA, in this case the investigation opens
 
 ## Documents generated in an investigation 
