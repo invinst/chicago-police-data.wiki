@@ -16,6 +16,7 @@
   + Photographs
   + Records
   + Testimony
+
 + __CR Summaries:__ Someone has typed out a narrative description of the Complaint Register
 
 ## IPRA policies & procedures
