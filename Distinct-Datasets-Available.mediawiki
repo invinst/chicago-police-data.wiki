@@ -30,6 +30,12 @@
 | Shootings + Taser + Death in Custody
 | Open 
 | http://portal.iprachicago.org/
+|-
+| FOIA June
+| CPD
+| Shootings
+| Open + Closed
+| Raw/raw dump June2016
 |}
 
 == Notes ==
