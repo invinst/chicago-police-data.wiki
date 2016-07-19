@@ -38,6 +38,9 @@
 | Raw/raw dump June2016
 |}
 
+Expanded version of table can be found <a href="https://docs.google.com/spreadsheets/d/1lUcrdeG53JdqdWRNxDzPfXKLaLooyvZ-0pEvkxIv1iw/edit#gid=0">here</a>. 
+<!-- jay suggests putting the larger table on the wiki as well, but how to make it fit? -->
+
 == Notes ==
 
 via @dgalt: 
