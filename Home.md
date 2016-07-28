@@ -12,7 +12,7 @@ First, you are welcome to download this data and do anything with it. This is a 
 
 If you are interested in contributing to this repository, there are several ways you can help:
 * Contribute on GitHub. It's an awesome service that lets us build this repository with completely open source. Visit our [issue tracker](https://github.com/invinst/chicago-police-data/issues) to see what needs to be done and what people are working on.
-* Come to [Chi Hack Night](https://chihacknight.org/) every Tuesday night at Merchandise Mart. We frequently meet up to discuss the project and volunteers connect with Invisible Institute folks. If we're not meeting on a given week, you can still check out other exciting civic tech projects that the Chicago community is building. 
+* Come to [Chi Hack Night](https://chihacknight.org/), every Tuesday night at [Merchandise Mart](https://goo.gl/maps/JdmVxeWruSk). We frequently meet up to discuss the project and volunteers connect with Invisible Institute folks. If we're not meeting on a given week, you can still check out other exciting civic tech projects that the Chicago community is building. 
 * Slack. Slack lets us collaborate remotely via a powerful chat interface. [Join us!](https://invisibleinstitute.signup.team/)
 
 # In-depth topics
