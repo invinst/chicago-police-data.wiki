@@ -1,0 +1,9 @@
+# IPRA June 2016 Dump
+
+In June 2016, the Independent Police Review Authority (IPRA) released a number of recordings, documents, and reports pertaining to incidents in which police officers discharged firearms. These can be found at http://portal.iprachicago.org/. This data is hugely important because of the direct evidence it gives related to various shooting cases.  This data has been mirrored at two locations: Document Cloud for searchable documents and Archive.org for bulk-downloadable video and sound files and documents.
+
+# FOIA
+
+We have three additional datasets that have been requested from the Chicago Police Department and IPRA by Invisible Institute (source in parentheses): the May data (IPRA), April Data (IPRA), and February data (IPRA). The May data contains all records of incidents in which firearms were discharged, both closed and open cases, from 2008 to April 2016. In comparison, the April data contains all allegations of police misconduct from 2012 to April 2016. Finally, the February data contains all incidents where firearms were discharged from September 26, 2006 to November 30, 2015. However, while the May data was FOIA’d (it’s a verb, we swear!) from IPRA, the February data was FOIA’d from the Chicago Police Department. While one might assume that these two datasets concord, and both are present in the April dataset, that’s not the case. The reason behind the discrepancy is likely the poor quality of the underlying data. If you’re interested in looking through these sets, check out the clean folder on Github.
+
+One more useful folder is the Context folder on Github. This folder contains documents that list all the Chicago Police Department employees. This could be used to cross-reference police officers listed in the May, April, and February datasets or used for something else entirely. 
