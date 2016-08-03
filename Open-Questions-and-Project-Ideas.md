@@ -1,5 +1,7 @@
 Here is a collection of open questions and potential project ideas that we are interested in. If you start up a project regarding anything, please open up a ticket in the [issue tracker](https://github.com/invinst/chicago-police-data/issues) and tag with "independent project". Also please ask someone to put a link here to that issue ticket. We use the issue tracker to help us be organized. 
 
+We're always trying to figure out what else we can do! Join the discussion in the [issue thread](https://github.com/invinst/shootings-data/issues/23). For inspiration, [here](http://fivethirtyeight.com/features/how-to-predict-which-chicago-cops-will-commit-misconduct/) is a really cool article by the good people at FiveThirtyEight that uses our data to test the “bad eggs” theory of policing.
+
 # Questions that could be answered
 
 * What patterns do we notice in terms of the officers most frequently associated with each category (involved / accused)?
