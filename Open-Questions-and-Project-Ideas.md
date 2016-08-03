@@ -14,10 +14,9 @@ Here is a collection of open questions and potential project ideas that we are i
 # Parse IPRA portal documents for officer names and titles
 
 When IPRA released CPD documents on recent incidents involving use of force, they included PDFs that cannot be easily searched. Creating a searchable index of officer names, including ranks and titles at the moment of the incident, will allow for pattern analysis & investigative journalism involving specific officers.
-Read through the IPRA Portal documents and type officer names in the relevant categories on the IPRA Portal Officers spreadsheet. 
-
-We have been parsing each document individually, so there is more than one row per Log number. A single incident will have a single Log number, but a variety of resulting documents (like Arrest Reports and Tactical Response Reports.) An officer may be a “reporting member” in one report, and a “member involved” in another. 
-Please include middle initials when available for officer names. Would be helpful to add a sheet with officer names and badge numbers (scraped from the document, not from another source.)
+* Read through the [IPRA Portal](http://portal.iprachicago.org/) documents and type officer names in the relevant categories on the [IPRA Portal Officers spreadsheet](https://docs.google.com/spreadsheets/d/1H0F3GZ-o1LJp8isJ7pQpaCE7QXQEDDFehRPXrHrCBtI/edit?usp=sharing). 
+* We have been parsing each document individually, so there is more than one row per Log number. A single incident will have a single Log number, but a variety of resulting documents (like Arrest Reports and Tactical Response Reports.) An officer may be a “reporting member” in one report, and a “member involved” in another. 
+* Please include middle initials when available for officer names. Would be helpful to add a sheet with officer names and badge numbers (scraped from the document, not from another source.)
 
 # Parse historical documents for category codes
 When CPD and IPRA intake and investigate a complaint, and enter that investigation into the database, they code it with a single category. Over time, the category code table has been edited, without historical records to track the changes. In order to check our data, we’d like to build a historical table of category codes & dates. The relationship is a number/letter to a narrative description, for example:
@@ -29,9 +28,9 @@ When CPD and IPRA intake and investigate a complaint, and enter that investigati
 
 In this example, the Code, Description, and On/Off Duty  come from IPRA, and the Group comes from “Group” names from CPD - which we added manually from the sources below.
 
-* 09/2015, we received this FOIA response from CPD, with three versions of a “Complaint Category Table.” May, 2014. March, 2013. August, 1999.
-* 10/2015, we received this FOIA response from IPRA, with this IPRA spreadsheet of category codes. It did not include any information about “Groups.” We read the CPD grouping, and using the May, 2014 version, grouped the IPRA spreadsheet.
-* Here is the working version of the Historical Category Codes to participate. You can find CR documents by searching CPDP.co for “has:document” and opening the complaints. Or, check the 
+* 09/2015, we received this [FOIA response](https://www.documentcloud.org/documents/2995639-CPD-Responsive-Letter-Category-Codes.html) from CPD, with three versions of a “Complaint Category Table.” [May 2014](https://www.documentcloud.org/documents/2995638-Category-Codes-CPD-May-Fourteen.html). [March 2013](https://www.documentcloud.org/documents/2995637-Category-Codes-CPD-March-Thirteen.html). [August 1999](https://www.documentcloud.org/documents/2995636-Category-Codes-CPD-August-Ninety-Nine.html).
+* 10/2015, we received this [FOIA response](https://www.documentcloud.org/documents/2642470-311-Response.html) from IPRA, with this [IPRA spreadsheet](https://docs.google.com/spreadsheets/d/1cbBSy7I-teRuMSzK1X9TMiLFL7olIqjBBApWApZfT6k/edit?usp=sharing) of category codes. It did not include any information about “Groups.” We read the CPD grouping, and using the May 2014 version, grouped the IPRA spreadsheet.
+* Here is the working version of the [Historical Category Codes](https://docs.google.com/spreadsheets/d/1As7iMPBfOhkUXYmIUTJVpTGg5tpLPtQnHMiOyGfvElU/edit?usp=sharing) to participate. You can find CR documents by searching [CPDP.co](http://cpdp.co/) for “has:document” and opening the complaints. Or, check the 
 * In order to fill this sheet out, find a CR document, read the narrative summaries, and code the allegations. There will be multiple allegations per CR. Even though the database used by IPRA & CPD only allows for one allegation per CR, we are going to scrape all of the allegations we know of.
 * You will have to make a judgement call as to what the category of an allegation is. Do the best you can. There is a list of defined categories. You can switch to the IPRA Codes + CPD Groups sheet to see the Groups and Categories, and especially to see which Group a Category is in. 
 * If you are unsure about your selection, highlight it! Periodically, a lawyer will review.
