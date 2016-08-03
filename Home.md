@@ -10,6 +10,8 @@ Additional non-affiliated volunteers including students, developers, civic hacke
 
 First, you are welcome to download this data and do anything with it. This is a resource intended to be available to the public.
 
+Check out some of the [[questions and projects|Open Questions and Project Ideas]] that we're working on or are interested in. 
+
 If you are interested in connecting with people working with this data, or if you want to help in maintaining the repository, you can:
 * Contribute on GitHub. Visit our [issue tracker](https://github.com/invinst/chicago-police-data/issues) to see what needs to be done and what people are working on.
 * Come to [Chi Hack Night](https://chihacknight.org/), every Tuesday night at [Merchandise Mart](https://goo.gl/maps/JdmVxeWruSk). We frequently meet up to discuss the project and volunteers connect with Invisible Institute folks. If we're not meeting on a given week, you can still check out other exciting civic tech projects that the Chicago community is building. 
