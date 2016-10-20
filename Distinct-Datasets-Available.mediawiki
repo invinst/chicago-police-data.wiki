@@ -33,7 +33,7 @@
 |-
 | FOIA June
 | CPD
-| Shootings
+| Complaints
 | Open + Closed
 | Raw/raw dump June2016
 |}
