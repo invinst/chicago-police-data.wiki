@@ -1,25 +1,25 @@
 {| 
 | Dataset name || Source || Content || Investigation status || Where to find
 |-
-| [[Citizens Police Data Project]] (CPDP)
+| Citizens Police Data Project (CPDP)
 | CPD
 | ? 
 | ? 
 | /complaints-merged-2015/
 |-
-| [[FOIA February]]
+| FOIA February
 | CPD
 | Firearm discharge
 | Open + Closed
 | /shootings-cpd-feb2016/
 |-
-| [[FOIA April]]
+| FOIA April
 | IPRA
 | Misconduct
 | Open + Closed
 | /complaints-ipra-2016-apr/
 |-
-| [[FOIA May]]
+| FOIA May
 | IPRA
 | Shootings
 | Open + Closed
@@ -31,13 +31,13 @@
 | Open 
 | http://portal.iprachicago.org/
 |-
-| [[FOIA June]]
+| FOIA June
 | CPD
 | Complaints
 | Open + Closed
 | /complaints-cpd-2016-jun/
 |-
-| [[FOIA October]]
+| FOIA October
 | CPD
 | Complaints
 | Open + Closed(?)
