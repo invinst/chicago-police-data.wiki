@@ -5,25 +5,25 @@
 | CPD
 | ? 
 | ? 
-| complaints-merged-2015
+| `/complaints-merged-2015/`
 |-
 | [[FOIA February]]
 | CPD
 | Firearm discharge
 | Open + Closed
-| shootings-cpd-feb2016
+| `/shootings-cpd-feb2016/`
 |-
 | [[FOIA April]]
 | IPRA
 | Misconduct
 | Open + Closed
-| complaints-ipra-2016-apr
+| `/complaints-ipra-2016-apr/`
 |-
 | [[FOIA May]]
 | IPRA
 | Shootings
 | Open + Closed
-| shootings-ipra-may2016
+| `/shootings-ipra-may2016/`
 |-
 | June Dump
 | IPRA
@@ -35,19 +35,19 @@
 | CPD
 | Complaints
 | Open + Closed
-| complaints-cpd-2016-jun
+| `/complaints-cpd-2016-jun/`
 |-
 | [[FOIA October]]
 | CPD
 | Complaints
 | Open + Closed(?)
-| complaints-cpd-2016-oct
+| `/complaints-cpd-2016-oct/`
 |-
 | [[FOIA November]]
 | CPD
 | Complaints
 | Open + Closed
-| complaints-cpd-2016-nov
+| `/complaints-cpd-2016-nov/`
 |}
 
 == Notes ==
