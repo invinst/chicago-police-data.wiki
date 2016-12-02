@@ -43,7 +43,7 @@
 | Open + Closed(?)
 | /complaints-cpd-2016-oct/
 |-
-| [[FOIA November]]
+| FOIA November
 | CPD
 | Complaints
 | Open + Closed
