@@ -5,25 +5,25 @@
 | CPD
 | ? 
 | ? 
-| Complaints data/
+| complaints-merged-2015
 |-
 | FOIA February
 | CPD
 | Firearm discharge
 | Open + Closed
-| Raw/raw dump Feburary2016
+| shootings-cpd-feb2016
 |-
 | FOIA April
 | IPRA
 | Misconduct
 | Open + Closed
-| Raw/raw dump April2016
+| complaints-ipra-2016-apr
 |-
 | FOIA May
 | IPRA
 | Shootings
 | Open + Closed
-| Raw/raw dump May2016
+| shootings-ipra-may2016
 |-
 | June Dump
 | IPRA
@@ -35,11 +35,20 @@
 | CPD
 | Complaints
 | Open + Closed
-| Raw/raw dump June2016
+| complaints-cpd-2016-jun
+|-
+| FOIA October
+| CPD
+| Complaints
+| Open + Closed(?)
+| complaints-cpd-2016-oct
+|-
+| FOIA November
+| CPD
+| Complaints
+| Open + Closed
+| complaints-cpd-2016-nov
 |}
-
-Expanded version of table can be found <a href="https://docs.google.com/spreadsheets/d/1lUcrdeG53JdqdWRNxDzPfXKLaLooyvZ-0pEvkxIv1iw/edit#gid=0">here</a>. 
-<!-- jay suggests putting the larger table on the wiki as well, but how to make it fit? -->
 
 == Notes ==
 
