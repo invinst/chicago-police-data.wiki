@@ -13,6 +13,8 @@ However, these ostensibly complete lists do not actually seem to contain all off
 
 Currently, the November and October datasets have not yet been added to the CPDB database, but all others have.
 
+The primary identifying columns common to these datasets are `'LAST_NME', 'FIRST_NME', 'RACE', 'APPOINTED DATE'`; these four together seem to be fairly good at specifying an officer uniquely. All datasets except for the active employees one also have columns labeled `'STAR1', 'STAR2', etc.` which gives the complete history of an officer's star number (badge number), which are switched when they change units. It should be noted that the unit history dataset does **not** add on a new star number for each subsequent unit change record, but instead simply anachronistically has the full star number history on each row associate to an officer.
+
 # Supplementary CPD information
 
 The following files in `/context_data/` contain information documenting aspects of the CPD officer data:
