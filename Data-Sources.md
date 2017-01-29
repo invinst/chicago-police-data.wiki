@@ -13,3 +13,13 @@ The May data contains all records of incidents in which firearms were discharged
 The June data contains complaint records stretching back to 2012, FOIA'd from the CPD. The October data is also complaints from the CPD, and goes back all the way to 1967, but is missing many fields compared to other datasets. The November data is similar but more complete, going back to 2000.
 
 One more useful folder is the Context folder on Github. This folder contains documents that list all the Chicago Police Department employees. This could be used to cross-reference police officers listed in the May, April, and February datasets or used for something else entirely. 
+
+### Links to FOIA response letters
+
+- [https://github.com/invinst/shootings-data/blob/master/shootings-cpd-feb2016/raw/15-6588%20Kalven%20F.pdf February]
+- April: [https://github.com/invinst/shootings-data/blob/master/complaints-ipra-apr2016/raw/Response%20Letter%20(IPRA)%20re-%20Complaints%20Data.pdf 1], [https://github.com/invinst/shootings-data/blob/master/complaints-ipra-apr2016/raw/Response%20Letter%20(IPRA)%20re-%20Shootings%20Data.pdf 2]
+- [https://assets.documentcloud.org/documents/2995577/217-Response-2.pdf May]
+- [https://github.com/invinst/shootings-data/blob/master/complaints-cpd-june2016/raw/P046957%20Responsive%20Letter.pdf June]
+- October?
+- November?
+
