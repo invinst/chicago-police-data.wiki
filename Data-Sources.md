@@ -16,11 +16,11 @@ One more useful folder is the Context folder on Github. This folder contains doc
 
 ### Links to FOIA response letters
 
-- A summary of the data sources for the current CPDB can be found [https://github.com/invinst/chicago-police-data/blob/master/complaints-merged-2015/Data%20sources%20-%203%20slides.pdf here].
-- [https://github.com/invinst/shootings-data/blob/master/shootings-cpd-feb2016/raw/15-6588%20Kalven%20F.pdf February]
-- April: [https://github.com/invinst/shootings-data/blob/master/complaints-ipra-apr2016/raw/Response%20Letter%20(IPRA)%20re-%20Complaints%20Data.pdf 1], [https://github.com/invinst/shootings-data/blob/master/complaints-ipra-apr2016/raw/Response%20Letter%20(IPRA)%20re-%20Shootings%20Data.pdf 2]
-- [https://assets.documentcloud.org/documents/2995577/217-Response-2.pdf May]
-- [https://github.com/invinst/shootings-data/blob/master/complaints-cpd-june2016/raw/P046957%20Responsive%20Letter.pdf June]
+- A summary of the data sources for the current CPDB can be found [here](https://github.com/invinst/chicago-police-data/blob/master/complaints-merged-2015/Data%20sources%20-%203%20slides.pdf).
+- [February](https://github.com/invinst/shootings-data/blob/master/shootings-cpd-feb2016/raw/15-6588%20Kalven%20F.pdf)
+- April: [1](https://github.com/invinst/shootings-data/blob/master/complaints-ipra-apr2016/raw/Response%20Letter%20(IPRA)%20re-%20Complaints%20Data.pdf), [2](https://github.com/invinst/shootings-data/blob/master/complaints-ipra-apr2016/raw/Response%20Letter%20(IPRA)%20re-%20Shootings%20Data.pdf)
+- [May](https://assets.documentcloud.org/documents/2995577/217-Response-2.pdf)
+- [June](https://github.com/invinst/shootings-data/blob/master/complaints-cpd-june2016/raw/P046957%20Responsive%20Letter.pdf)
 - October?
 - November?
 
