@@ -1,49 +1,49 @@
 {| 
 | Dataset name || Source || Content || Investigation status || Where to find
 |-
-| Citizens Police Data Project (CPDP)
+| [https://github.com/invinst/chicago-police-data/tree/master/complaints-merged-2015 Citizens Police Data Project (CPDP)]
 | CPD
 | ? 
 | ? 
 | /complaints-merged-2015/
 |-
-| FOIA February
+| [https://github.com/invinst/chicago-police-data/tree/master/shootings-cpd-feb2016 FOIA February]
 | CPD
 | Firearm discharge
 | Open + Closed
 | /shootings-cpd-feb2016/
 |-
-| FOIA April
+| [https://github.com/invinst/chicago-police-data/tree/master/complaints-ipra-2016-apr FOIA April]
 | IPRA
 | Misconduct
 | Open + Closed
 | /complaints-ipra-2016-apr/
 |-
-| FOIA May
+| [https://github.com/invinst/chicago-police-data/tree/master/shootings-ipra-may2016 FOIA May]
 | IPRA
 | Shootings
 | Open + Closed
 | /shootings-ipra-may2016/
 |-
-| June Dump
+| [https://github.com/invinst/chicago-police-data/tree/master/open_investigations-ipra-portal June Dump]
 | IPRA
 | Shootings + Taser + Death in Custody
 | Open 
 | http://portal.iprachicago.org/
 |-
-| FOIA June
+| [https://github.com/invinst/chicago-police-data/tree/master/complaints-cpd-2016-jun FOIA June]
 | CPD
 | Complaints
 | Open + Closed
 | /complaints-cpd-2016-jun/
 |-
-| FOIA October
+| [https://github.com/invinst/chicago-police-data/tree/master/complaints-merged-2015 FOIA October]
 | CPD
 | Complaints
 | Open + Closed(?)
 | /complaints-cpd-2016-oct/
 |-
-| FOIA November
+| [https://github.com/invinst/chicago-police-data/tree/master/complaints-cpd-2016-nov FOIA November]
 | CPD
 | Complaints
 | Open + Closed
