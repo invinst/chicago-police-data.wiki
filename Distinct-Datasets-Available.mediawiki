@@ -41,13 +41,13 @@
 | CPD
 | Complaints
 | Open + Closed(?)
-| 
+| Beginning of time (1967) to production date (in 2016), but seems to exclude some already-released complaints
 |-
 | [https://github.com/invinst/chicago-police-data/tree/master/complaints-cpd-2016-nov FOIA November]
 | CPD
 | Complaints
 | Open + Closed
-| 
+| 2000 through production date (June 17, 2016)
 |}
 
 <sup>1</sup>As defined by the FOIA response letter or dump specifications; the actual datasets seem to have noisy or nonsensical dates at times.
