@@ -5,7 +5,7 @@
 | CPD
 | Complaints
 | Open + Closed 
-| 
+| Unclear (earliest cases from 2001 are missing incident dates) to 2015-09-04
 |-
 | [https://github.com/invinst/chicago-police-data/tree/master/shootings-cpd-feb2016 FOIA February]
 | CPD
