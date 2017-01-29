@@ -25,12 +25,12 @@
 | Open + Closed
 | 21-Oct-2008 to 31-Jan-2016
 |-
-| [https://github.com/invinst/chicago-police-data/tree/master/open_investigations-ipra-portal June Dump]
+| [https://github.com/invinst/chicago-police-data/tree/master/open_investigations-ipra-portal June Dump] (from [http://portal.iprachicago.org/ here])
 | IPRA
 | Shootings + Taser + Death in Custody
 | Open 
-| http://portal.iprachicago.org/
-|- 4-Jan-2011 to 7-Apr-2016
+| 4-Jan-2011 to 7-Apr-2016
+|- 
 | [https://github.com/invinst/chicago-police-data/tree/master/complaints-cpd-2016-jun FOIA June]
 | CPD
 | Complaints
