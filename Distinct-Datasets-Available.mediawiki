@@ -50,7 +50,13 @@
 | /complaints-cpd-2016-nov/
 |}
 
-== Notes ==
+The link for each row will show the README file, which will have more details on that particular dataset.
+
+- [[Data Sources|More details on data sources]]
+
+- [[Complaint Comparison|Comparison of complaint files]]
+
+== Miscellaneous notes ==
 
 via @dgalt: 
 
