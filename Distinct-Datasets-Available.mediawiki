@@ -17,25 +17,25 @@
 | IPRA
 | Misconduct
 | Open + Closed
-| 
+| Four years prior to production to production in April 2016 (so roughly April 2012-April 2016)
 |-
 | [https://github.com/invinst/chicago-police-data/tree/master/shootings-ipra-may2016 FOIA May]
 | IPRA
 | Shootings
 | Open + Closed
-| 
+| 2007 to production (May 2016)
 |-
 | [https://github.com/invinst/chicago-police-data/tree/master/open_investigations-ipra-portal June Dump] (from [http://portal.iprachicago.org/ here])
 | IPRA
 | Shootings + Taser + Death in Custody
 | Open 
-| 
+| 2011 to May 2016 (with end of IPRA operations)
 |- 
 | [https://github.com/invinst/chicago-police-data/tree/master/complaints-cpd-2016-jun FOIA June]
 | CPD
 | Complaints
 | Open + Closed
-| 
+| April 7, 2012 to production (June 2016)
 |-
 | [https://github.com/invinst/chicago-police-data/tree/master/complaints-merged-2015 FOIA October]
 | CPD
