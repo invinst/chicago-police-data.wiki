@@ -34,22 +34,22 @@ Keeping in mind that relatively small numbers of discrepancies can probably be e
 
 * Between the April dataset and the pre-2016 CPDB data, there were a total of **3185** common records, of which
 
-** **45** had differing final findings
+* * **45** had differing final findings
 
-** **1872** had differing category codes
+* * **1872** had differing category codes
 
-** **1947** had differing investigators
+* * **1947** had differing investigators
 
 * Between the June dataset and the pre-2016 CPDB data, there were a total of **13832** common records, of which
 
-** **41** had differing investigators
+* * **41** had differing investigators
 
 * Between the November dataset and the pre-2016 CPDB data, there were a total of **47645** common records, of which
 
-** **89** had differing final findings
+* * **89** had differing final findings
 
-** **27599** had differing final outcomes
+* * **27599** had differing final outcomes
 
-** **2231** had differing category codes
+* * **2231** had differing category codes
 
-** **37** had differing investigators
+* * **37** had differing investigators
