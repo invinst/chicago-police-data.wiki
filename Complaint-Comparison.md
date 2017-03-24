@@ -48,6 +48,6 @@ Keeping in mind that relatively small numbers of discrepancies can probably be e
 
 ## Final findings ('FINDING_CODE' vs 'final_finding', 45 mismatches of 3185)
 
-* A disproportionate number of mismatched final findings in April have their <pre>category</pre> column listed as <pre>operation/personnel</pre>: 9/45 in mismatches vs. 46/3140 in non-mismatches.
-* Disproportionately many have their <pre>final_finding</pre> column as <pre>sustained</pre>: 39/45 vs. 2/3140. For <pre>FINDING_CODE</pre> it's 27/45 vs 89/3140. For <pre>result</pre> it's also 39/45 vs. 2/3140 (this is probably equivalent information to the <pre>final_finding</pre> column within the pre-2016 CPDB dataset.)
-* A disproportionate number of the mismatches had <pre>firearm - off duty no injury</pre> as their <pre>allegation_name</pre>: 16/45 vs 132/3140.
+* A disproportionate number of mismatched final findings in April have their `category` column listed as `operation/personnel`: 9/45 in mismatches vs. 46/3140 in non-mismatches.
+* Disproportionately many have their `final_finding` column as `sustained`: 39/45 vs. 2/3140. For `FINDING_CODE` it's 27/45 vs 89/3140. For `result` it's also 39/45 vs. 2/3140 (this is probably equivalent information to the `final_finding` column within the pre-2016 CPDB dataset.)
+* A disproportionate number of the mismatches had `Excessive Force - Use Of Firearm / Off Duty - No Injury` as their `allegation_name`: 16/45 vs 132/3140.
