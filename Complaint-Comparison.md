@@ -51,3 +51,11 @@ Keeping in mind that relatively small numbers of discrepancies can probably be e
 * A disproportionate number of mismatched final findings in April have their `category` column listed as `operation/personnel`: 9/45 in mismatches vs. 46/3140 in non-mismatches.
 * Disproportionately many have their `final_finding` column as `sustained`: 39/45 vs. 2/3140. For `FINDING_CODE` it's 27/45 vs 89/3140. For `result` it's also 39/45 vs. 2/3140 (this is probably equivalent information to the `final_finding` column within the pre-2016 CPDB dataset.)
 * A disproportionate number of the mismatches had `Excessive Force - Use Of Firearm / Off Duty - No Injury` as their `allegation_name`: 16/45 vs 132/3140.
+
+## Categories ('CURRENT_CATEGORY' vs 'category', 1872 mismatches of 3185)
+
+* `EXCESSIVE FORCE / ON DUTY - INJURY` for both `CURRENT_CATEGORY` and `INITIAL_CATEGORY` is disproportionately present in the mismatches.
+* On the other hand, `RACIAL / ETHNIC, ETC.` is disproportionately present in the matches for the same columns.
+* `Arrest/Lock-up Procedures` is disproportionately present as well for `category` in the mismatches.
+* `Excessive Force - Use Of Firearm / Off Duty - No Injury` and `Unnecessary Display Of Weapon / Off Duty` are both very present in mismatches, but not present at all in matches.
+* Almost all the mismatches are `Unsustained` in `result` and `outcome_edit`, whereas it is a significant part but not a majority of the matches (though note that it is the most common in general)
