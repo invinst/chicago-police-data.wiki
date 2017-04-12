@@ -40,7 +40,7 @@ Keeping in mind that relatively small numbers of discrepancies can probably be e
 * * **41** had differing investigators
 * Between the November dataset and the pre-2016 CPDB data, there were a total of **47645** common records, of which
 * * **89** had differing final findings
-* * **27599** had differing final outcomes
+* * **244** had differing final outcomes
 * * **2231** had differing category codes
 * * **37** had differing investigators
 
