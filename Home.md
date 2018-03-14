@@ -19,11 +19,7 @@ If you are interested in connecting with people working with this data, or if yo
 
 # In-depth topics
 
-* Where does the data come from? [[Data Sources]]
 * [[Useful Terminology]]
 * [[IPRA complaint investigation process]]
 * [[IPRA use-of-force investigation process]]
 * [[Open Questions and Project Ideas]]
-* [[CPD Database]] -- about the Chicago Police Department's database
-* [[Distinct Datasets Available]] -- more detailed notes about datasets
-* [[News]] -- relevant articles in the news
