@@ -1,1 +1,0 @@
-![Process flow chart](https://github.com/invinst/chicago-police-data/raw/master/background/Complaints%20process%20flowchart.png)
